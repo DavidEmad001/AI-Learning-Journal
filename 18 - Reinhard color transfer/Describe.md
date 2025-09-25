@@ -1,0 +1,1 @@
+This code is to apply any filter of an image to a list of images in no time
